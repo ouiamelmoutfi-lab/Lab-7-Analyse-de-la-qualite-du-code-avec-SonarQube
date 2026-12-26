@@ -29,3 +29,13 @@ mvn -B sonar:sonar -Dsonar.projectKey=mon-app-qualite -Dsonar.host.url=http://lo
 ![Maven verify défauts](captures/02-maven-verify-defauts.png)
 
 > **Remarque :** Docker Desktop n'était pas démarré lors de la génération et aucun `SONAR_TOKEN` / serveur SonarQube accessible depuis GitHub Actions n'est configuré. La compilation/tests Maven et le workflow `SonarQube Analysis` s'exécutent réellement ; l'étape `sonar:sonar` s'active automatiquement dès que `SONAR_TOKEN` et `SONAR_HOST_URL` sont ajoutés dans les secrets du dépôt.
+
+## Captures GitHub réelles
+
+**Figure 03 — Page principale du dépôt GitHub.**
+
+![Dépôt GitHub Lab 7](captures/03-github-repo.png)
+
+**Figure 04 — Exécution GitHub Actions (SonarQube Analysis, vert).**
+
+![Actions Lab 7](captures/04-github-actions.png)
